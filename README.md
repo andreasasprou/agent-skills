@@ -2,6 +2,8 @@
 
 Curated plugins for Claude Code - skills, hooks, and tools.
 
+PR environment check.
+
 ## Quick Start
 
 ```bash
